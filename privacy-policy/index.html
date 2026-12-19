@@ -70,7 +70,7 @@
       <section id="summary">
         <h2>1. Summary</h2>
         <div class="callout">
-          <p><strong>The short version:</strong> Social Lock keeps your lock rules, schedules and timers on your device. We don't ask you to create an account and we don't send that information to our servers. The app shows ads through Google AdMob, which may collect certain device information as described in section 5.</p>
+          <p><strong>The short version:</strong> Social Lock keeps your lock rules, schedules and timers on your device. We don't ask you to create an account and we don't send that information to our servers. The app shows ads through Google AdMob, which may collect certain device information as described in section 5. You can manage ad consent in the app at any time.</p>
         </div>
       </section>
 
@@ -113,6 +113,7 @@
               <tr><td><strong>Notifications</strong><br><code>POST_NOTIFICATIONS</code></td><td>Used for the ongoing notification that keeps monitoring active and for schedule alerts.</td></tr>
               <tr><td><strong>Foreground service</strong><br><code>FOREGROUND_SERVICE</code><br><code>FOREGROUND_SERVICE_SPECIAL_USE</code></td><td>Lets the overlay monitoring service keep running reliably while your locks are active.</td></tr>
               <tr><td><strong>Run at startup</strong><br><code>RECEIVE_BOOT_COMPLETED</code></td><td>Restarts protection and re-creates your schedule alerts after a reboot, time change or app update.</td></tr>
+              <tr><td><strong>Advertising ID</strong><br><code>AD_ID</code></td><td>Declared because the Google Mobile Ads SDK uses the Android Advertising ID to serve and measure ads. Social Lock itself does not read or store it.</td></tr>
               <tr><td><strong>Internet access</strong><br>(used by the ads SDK)</td><td>Needed by Google AdMob to load and display ads. Social Lock does not use the internet to send your lock settings anywhere.</td></tr>
             </tbody>
           </table>
@@ -130,8 +131,11 @@
           <li>Device and app information, such as model, OS version and app version.</li>
           <li>Ad interaction and performance or crash diagnostics.</li>
         </ul>
-        <p>This information is collected and processed by Google under <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a>. See also <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">how Google uses information from sites or apps that use its services</a>. Meteor Lab does not receive your Advertising ID from these ads and does not sell or trade your app-locking data.</p>
-        <p><strong>Controlling ads:</strong> you can reset your Advertising ID or opt out of ads personalization in Android under <em>Settings → Privacy → Ads</em> (the exact path varies by device). Where required by law, such as in the EEA and UK, ads consent choices are provided through Google's consent tools.</p>
+        <p>This information is collected and processed by Google under <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a>. See also <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">how Google uses information from sites or apps that use its services</a>. The Google Mobile Ads SDK in the app uses the Advertising ID to serve and measure ads. Meteor Lab does not receive your Advertising ID from these ads, does not link ad data to your lock settings, and does not sell or trade your app-locking data.</p>
+        <p><strong>Controlling ads:</strong> you can reset your Advertising ID or opt out of ads personalization in Android under <em>Settings → Privacy → Ads</em> (the exact path varies by device). </p>
+        <h3>Consent in the EEA, UK and Switzerland</h3>
+        <p>If you are in the European Economic Area, the United Kingdom or Switzerland, the app shows a consent message from Google's User Messaging Platform before any ads are requested. Ads are not requested until consent allows it. Your consent choice is stored on your device by Google's consent tool.</p>
+        <p>You can change or withdraw your ad consent at any time in the app under <em>About → Ad Privacy Settings</em>. This button is shown where the law requires it.</p>
       </section>
 
       <section id="sharing">
@@ -151,7 +155,7 @@
 
       <section id="children">
         <h2>9. Children's privacy</h2>
-        <p>Social Lock is intended for a general audience and is not directed at children under 13 (or the minimum age in your country). We do not knowingly collect personal information from children. If you believe a child has provided personal information through the app, contact us and we will help resolve it.</p>
+        <p>Social Lock is intended for a general audience and is not directed at children. We do not knowingly collect personal information from anyone under 13, or under the minimum age required in your country. If you believe a child has provided personal information through the app, contact us and we will help resolve it.</p>
       </section>
 
       <section id="rights">
@@ -160,6 +164,7 @@
         <ul>
           <li>Revoke Usage Access, overlay and notification permissions in Android Settings (some lock features will stop working).</li>
           <li>Reset your Advertising ID or opt out of ads personalization in your device settings.</li>
+          <li>Change or withdraw your ad consent in the app under About → Ad Privacy Settings (where shown).</li>
           <li>Delete the app's data by clearing storage or uninstalling.</li>
         </ul>
         <p>Depending on where you live (for example under the GDPR or the CCPA), you may have rights to access, correct, delete or restrict the use of your personal data. Since Social Lock keeps no personal data on its own servers, most of these are met by the steps above. For anything else, email <a href="mailto:meteorlab75@gmail.com">meteorlab75@gmail.com</a>.</p>
