@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found – Social Lock</title><meta name="robots" content="noindex">
+<style>
+:root{color-scheme:light dark}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;text-align:center;font-family:Inter,"Segoe UI",system-ui,sans-serif;background:#f8f9ff;color:#191c22}
+@media(prefers-color-scheme:dark){body{background:#0f131a;color:#e2e2e9}a.b{background:#b0c6ff!important;color:#002d6f!important}}
+h1{font-size:clamp(3rem,12vw,6rem);margin:0;letter-spacing:-.04em;color:#2b5ea7}
+@media(prefers-color-scheme:dark){h1{color:#b0c6ff}}
+p{margin:8px 0 24px;opacity:.8}
+a.b{display:inline-block;padding:13px 26px;border-radius:14px;background:#2b5ea7;color:#fff;font-weight:700;text-decoration:none}
+</style></head>
+<body><main><h1>404</h1><p>This page doesn't exist or has moved.</p>
+<a class="b" id="home" href="/">Back to Social Lock</a></main>
+<script>
+// Works on user sites (user.github.io) and project sites (user.github.io/repo/)
+(function(){var p=location.pathname.split('/').filter(Boolean),h=location.hostname;
+if(/\.github\.io$/.test(h)&&p.length){document.getElementById('home').href='/'+p[0]+'/';}})();
+</script></body></html>
